@@ -1,0 +1,6 @@
+- Program: BSIT
+- Year: 3rd year
+- Section: G5
+- Favorite Language: Java
+- One Git Tip Learned: Use `git commit` often
+- GitHub: @josepharrybutihen
